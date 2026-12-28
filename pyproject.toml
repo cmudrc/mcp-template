@@ -28,7 +28,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "fastmcp~=2.13.1",
+  "fastmcp~=4.2.11",
 ]
 
 [project.optional-dependencies]
